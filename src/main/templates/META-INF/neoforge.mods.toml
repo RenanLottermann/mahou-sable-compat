@@ -1,0 +1,46 @@
+# Os valores entre chaves são preenchidos pelo build.gradle com o que está no gradle.properties
+modLoader = "javafml"
+loaderVersion = "${loader_version_range}"
+license = "${mod_license}"
+issueTrackerURL = "https://github.com/RenanLottermann/mahou-sable-compat/issues"
+
+[[mods]]
+modId = "${mod_id}"
+version = "${mod_version}"
+displayName = "${mod_name}"
+displayURL = "https://github.com/RenanLottermann/mahou-sable-compat"
+authors = "${mod_authors}"
+description = '''
+Faz as explosões do Mystic Staff (Mahou Tsukai) acontecerem onde o barco do Sable / Create Aeronautics está, em vez de travar o jogo.
+'''
+
+[[mixins]]
+config = "${mod_id}.mixins.json"
+
+[[dependencies.${mod_id}]]
+modId = "neoforge"
+type = "required"
+versionRange = "[${neo_version},)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.${mod_id}]]
+modId = "minecraft"
+type = "required"
+versionRange = "${minecraft_version_range}"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.${mod_id}]]
+modId = "mahoutsukai"
+type = "required"
+versionRange = "[${mahou_tsukai_version},)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.${mod_id}]]
+modId = "sable"
+type = "required"
+versionRange = "[${sable_version},)"
+ordering = "AFTER"
+side = "BOTH"

@@ -1,0 +1,5 @@
+# O gradlew precisa de LF para rodar no Linux e no macOS
+gradlew text eol=lf
+*.bat text eol=crlf
+*.jar binary
+*.nbt binary

@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "package": "io.github.renanlottermann.mahousablecompat.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "BeamProjectileEntityMixin",
+    "MysticStaffMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
