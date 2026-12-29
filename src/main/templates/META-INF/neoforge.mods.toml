@@ -11,7 +11,7 @@ displayName = "${mod_name}"
 displayURL = "https://github.com/RenanLottermann/mahou-sable-compat"
 authors = "${mod_authors}"
 description = '''
-Faz as explosões do Mystic Staff (Mahou Tsukai) acontecerem onde o barco do Sable / Create Aeronautics está, em vez de travar o jogo.
+Faz as explosões do Mystic Staff (Mahou Tsukai) atingirem os barcos do Sable / Create Aeronautics, em vez de travar o jogo.
 '''
 
 [[mixins]]

@@ -43,6 +43,13 @@ repositories {
             includeGroup 'curse.maven'
         }
     }
+    // Mods do Modrinth: "maven.modrinth:<nome>:<versão>"
+    maven {
+        url = 'https://api.modrinth.com/maven'
+        content {
+            includeGroup 'maven.modrinth'
+        }
+    }
 }
 
 dependencies {
@@ -51,6 +58,10 @@ dependencies {
     compileOnly("dev.ryanhcode.sable-companion:sable-companion-common-1.21.1:${sable_companion_version}") {
         transitive = false
     }
+
+    // Só para testar com os barcos do modpack. O mod não usa nada deles, por isso não estão no neoforge.mods.toml.
+    runtimeOnly "curse.maven:create-328085:${create_file_id}"
+    runtimeOnly "maven.modrinth:create-aeronautics:${create_aeronautics_version}"
 }
 
 neoForge {

@@ -3,6 +3,7 @@
   "package": "io.github.renanlottermann.mahousablecompat.mixin",
   "compatibilityLevel": "JAVA_21",
   "mixins": [
+    "BakuretsuMixin",
     "BeamProjectileEntityMixin",
     "MysticStaffMixin"
   ],
